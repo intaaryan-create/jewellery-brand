@@ -1,0 +1,11 @@
+{
+  "description": "Handcrafted Kundan, Meenakari and Polki jewellery from Jaipur, with a real-time 3D try-on for earrings, necklaces, rings and bangles.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "Clavion \u2014 Jaipur jewellery with live 3D try-on"
+}
