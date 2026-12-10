@@ -1,0 +1,14 @@
+packages:
+  - '.'
+# linux = Figma Make sandbox; current = local dev machine (e.g. macOS arm64)
+supportedArchitectures:
+  os:
+    - current
+    - linux
+  cpu:
+    - current
+    - x64
+    - arm64
+  libc:
+    - current
+    - glibc
